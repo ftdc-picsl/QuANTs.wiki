@@ -17,6 +17,7 @@ as.wide: boolean flag to return a wide-format data.frame
 
 ## Here are some examples:
 For all examples:
+
 path="/data/grossman/pipedream2018/crossSectional/"
 ids = c("100006","100013","100015","100061","100064")
 
