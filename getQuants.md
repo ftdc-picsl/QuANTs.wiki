@@ -15,7 +15,10 @@ measure: the measure of interest (e.g. "thickness", "volume", etc)
 metric: the summary metric (e.g. "mean", "max", etc)
 as.wide: boolean flag to return a wide-format data.frame
 
-## Here are some examples, assuming a pre-defined path and id list
+## Here are some examples:
+For all examples:
+path="/data/grossman/pipedream2018/crossSectional/"
+ids = c("100006","100013","100015","100061","100064")
 
 ### To get brain volumes
 
