@@ -19,6 +19,7 @@ A number of optional parameters, make it easier to obtain only the values of int
 For all examples:
 
 path="/data/grossman/pipedream2018/crossSectional/"
+
 ids = c("100006","100013","100015","100061","100064")
 
 ### To get brain volumes
