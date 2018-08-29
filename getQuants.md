@@ -23,20 +23,49 @@ path="/data/grossman/pipedream2018/crossSectional/"
 ids = c("100006","100013","100015","100061","100064")
 
 ### To get brain volumes
-
 brainVolumes = getQuants(path=path, id=ids, system="brain", measure="volume", as.wide=T)
 
 ### To get the volumes of the six-tissue segmentations:
-
 tissueVolumes = getQuants(path=path, id=ids, system="antsct", measure="volume", as.wide=T)
 
 ### To get the volumes of only white matter and cortex
-
 tissue2Volumes = getQuants(path=path, id=ids, system="antsct", measure="volume", label=c(2,3), as.wide=T)
 
 ### To get mindboggle label volumes
-
 mbVolumes = getQuants(path=path, id=ids, system="mindboggle", measure="volume", as.wide=T)
 
 ### To get mean thickness in mindboggle labels
 mbThickness = getQuants(path=path, id=ids, system="mindboggle", measure="thickness", metric="mean", as.wide=T)
+
+### To get volume of left-hemisphere, temporal-lobe, cortical regions
+The built in labelsets have associated meta-data that is available in QuANTs. For the mindboggle labelset, we use the mindBoggleLabels data.frame that is preloaded when QuANTs is loaded.
+
+leftIdx = which(mindBoggleLabels$hemisphere=="left")
+
+cortexIdx = which( mindBoggleLabels$cortex==1 )
+
+temporalIdx = which( mindBoggleLabels$lobe=="temporal")
+
+now we merge these index lists:
+
+lcIdx = intersect( leftIdx, cortexIdx )
+
+lctIdx = intersect( lcIdx, temporalIdx )
+
+we can print the names of the regions to double check our work;
+
+paste( mindBoggleLabels$hemisphere[lctIdx], mindBoggleLabels$name[ lctIdx ] )
+
+now get the actual label numbers and call getQuants()
+
+labels = mindBoggleLabels$number[ lctIdx ]
+
+lctVolumes = getQuants(path=path, id=id, label=labels, system="mindboggle", measure="volume", as.wide=T)
+
+
+
+
+
+
+
+
