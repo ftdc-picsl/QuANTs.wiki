@@ -39,5 +39,4 @@ tissue2Volumes = getQuants(path=path, id=ids, system="antsct", measure="volume",
 mbVolumes = getQuants(path=path, id=ids, system="mindboggle", measure="volume", as.wide=T)
 
 ### To get mean thickness in mindboggle labels
-
 mbThickness = getQuants(path=path, id=ids, system="mindboggle", measure="thickness", metric="mean", as.wide=T)
