@@ -38,6 +38,9 @@ ids = c("100006","100013","100015","100061","100064")
 
 ### To get volume of left-hemisphere, temporal-lobe, cortical regions
 The built in labelsets have associated meta-data that is available in QuANTs. For the mindboggle labelset, we use the mindBoggleLabels data.frame that is preloaded when QuANTs is loaded. Many of these commands could be combined to create more complex, one-line commands, but here we favorable readability.
+
+Note: The below will always work, but I am working on some helper routines to streamline the process below
+
 <pre>
 leftIdx = which(mindBoggleLabels$hemisphere=="left")
 cortexIdx = which( mindBoggleLabels$cortex==1 )
