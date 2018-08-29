@@ -3,17 +3,17 @@ getQuants is a function to help simplify the process of obtaining the values of 
 
 The required parameters for getQuants() are:
 
-path: location of antsct base directory, e.g. /data/grossman/pipedream2018/crossSectional/antsct/
-id: list of subjects to include
+* path: location of antsct base directory, e.g. /data/grossman/pipedream2018/crossSectional/antsct/
+* id: list of subjects to include
 
 A number of optional parameters, make it easier to obtain only the values of interest, these may be a single string, or a vector of strings:
 
-date: a list with a date for each id in the list (default is to obtain all dates for each id)
-system: only return values for the labeling system/s indicated
-label: the label numbers to return
-measure: the measure of interest (e.g. "thickness", "volume", etc)
-metric: the summary metric (e.g. "mean", "max", etc)
-as.wide: boolean flag to return a wide-format data.frame
+* date: a list with a date for each id in the list (default is to obtain all dates for each id)
+* system: only return values for the labeling system/s indicated0
+* label: the label numbers to return
+* measure: the measure of interest (e.g. "thickness", "volume", etc)
+* metric: the summary metric (e.g. "mean", "max", etc)
+* as.wide: boolean flag to return a wide-format data.frame
 
 ## Here are some examples:
 For all examples:
