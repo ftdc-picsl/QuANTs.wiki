@@ -37,25 +37,13 @@ ids = c("100006","100013","100015","100061","100064")
 <pre>mbThickness = getQuants(path=path, id=ids, system="mindboggle", measure="thickness", metric="mean", as.wide=T)</pre>
 
 ### To get volume of left-hemisphere, temporal-lobe, cortical regions
-The built in labelsets have associated meta-data that is available in QuANTs. For the mindboggle labelset, we use the mindBoggleLabels data.frame that is preloaded when QuANTs is loaded. Many of these commands could be combined to create more complex, one-line commands, but here we favorable readability.
-
-Note: The below will always work, but I am working on some helper routines to streamline the process below
+The built in labelsets have associated meta-data that is available in QuANTs. A helper routine is provided to extract subsets of interest.
 
 <pre>
-leftIdx = which(mindBoggleLabels$hemisphere=="left")
-cortexIdx = which( mindBoggleLabels$cortex==1 )
-temporalIdx = which( mindBoggleLabels$lobe=="temporal")
-</pre>
-now we merge these index lists:
-<pre>
-lcIdx = intersect( leftIdx, cortexIdx )
-lctIdx = intersect( lcIdx, temporalIdx )
+labels = getQuantsLabelNumbers( hemisphere="left", cortex=TRUE, group="temporal" )
 </pre>
 
-we can print the names of the regions to double check our work;
-<pre>paste( mindBoggleLabels$hemisphere[lctIdx], mindBoggleLabels$name[ lctIdx ] )</pre>
-
-now get the actual label numbers and call getQuants()
+now get values for these labels via getQuants()
 <pre>
 labels = mindBoggleLabels$number[ lctIdx ]
 lctVolumes = getQuants(path=path, id=id, label=labels, system="mindboggle", measure="volume", as.wide=T)
