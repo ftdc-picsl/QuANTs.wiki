@@ -40,7 +40,7 @@ ids = c("100006","100013","100015","100061","100064")
 The built in labelsets have associated meta-data that is available in QuANTs. A helper routine is provided to extract subsets of interest.
 
 <pre>
-labels = getQuantsLabelNumbers( hemisphere="left", cortex=TRUE, group="temporal" )
+labels = getQuantsLabelNumbers( system="mindboggle", hemisphere="left", cortex=TRUE, group="temporal" )
 </pre>
 
 now get values for these labels via getQuants()
