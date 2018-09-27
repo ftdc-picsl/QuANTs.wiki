@@ -45,7 +45,6 @@ labels = getQuantsLabelNumbers( hemisphere="left", cortex=TRUE, group="temporal"
 
 now get values for these labels via getQuants()
 <pre>
-labels = mindBoggleLabels$number[ lctIdx ]
 lctVolumes = getQuants(path=path, id=id, label=labels, system="mindboggle", measure="volume", as.wide=T)
 </pre>
 
