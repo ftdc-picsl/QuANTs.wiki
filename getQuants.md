@@ -45,7 +45,7 @@ labels = getQuantsLabelNumbers( system="mindboggle", hemisphere="left", cortex=T
 
 now get values for these labels via getQuants()
 <pre>
-lctVolumes = getQuants(path=path, id=id, label=labels, system="mindboggle", measure="volume", as.wide=T)
+lctVolumes = getQuants(path=path, id=ids, label=labels, system="mindboggle", measure="volume", as.wide=T)
 </pre>
 
 
