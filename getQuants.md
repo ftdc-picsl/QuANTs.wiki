@@ -14,6 +14,7 @@ A number of optional parameters, make it easier to obtain only the values of int
 * measure: the measure of interest (e.g. "thickness", "volume", etc)
 * metric: the summary metric (e.g. "mean", "max", etc)
 * as.wide: boolean flag to return a wide-format data.frame
+* rename: boolean flag to return descriptive names
 
 ## Here are some examples:
 For all examples:
