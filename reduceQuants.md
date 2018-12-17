@@ -11,7 +11,7 @@ First we identify where the data is and which subjects to use
 <pre>
 path="/data/grossman/pipedream2018/crossSectional/antsct"
 ids = c("100006","100013","100015","100061","100064")
-<pre>
+</pre>
 
 Next we get the label number for the desired grouping of labels, here that is left temporal cortex
 <pre>
