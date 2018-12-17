@@ -21,7 +21,7 @@ labels = getQuantsLabelNumbers( system="mindboggle", hemisphere="left", cortex=T
 Now we get the values, note that in order to correctly average over the regions, we also need to get their volume values
 <pre>
 lctData = getQuants(path=path, id=ids, label=labels, system="mindboggle", measure=c("volume","thickness"), metric=c("numeric", "mean") )
-<pre>
+</pre>
 
 Finally, we make the call to reduceQuants() to obtain a single reduce value for each subject/timepoint combination.
 <pre>
