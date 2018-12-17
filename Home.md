@@ -7,6 +7,6 @@ Quality control, quantifying regional values, and querying of ANTs output. There
 
 Some useful R functions include:
 
-* reduceQuants[[reduceQuants]] - reduce a set of regions into a single measure per subject. Useful for doing something like: finding the volume and mean cortical thickness in left frontal cortex.
+* [[reduceQuants]] - reduce a set of regions into a single measure per subject. Useful for doing something like: finding the volume and mean cortical thickness in left frontal cortex.
 
 
