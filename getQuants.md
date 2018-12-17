@@ -19,7 +19,7 @@ A number of optional parameters, make it easier to obtain only the values of int
 ## Here are some examples:
 For all examples:
 <pre>
-path="/data/grossman/pipedream2018/crossSectional/"
+path="/data/grossman/pipedream2018/crossSectional/antsct"
 ids = c("100006","100013","100015","100061","100064")
 </pre>
 ### To get brain volumes
