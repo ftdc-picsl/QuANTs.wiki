@@ -13,4 +13,6 @@ Rather than installing QuANTs on your own machine it may be easiest to use to R 
 
 /data/grossman/pipedream2018/bin/R/R-3.4.3/bin/R
 
+For questions (at Penn) please post on the #quants channel at https://ftdc-picsl.slack.com
+
 
