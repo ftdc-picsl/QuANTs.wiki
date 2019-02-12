@@ -9,7 +9,7 @@ Some useful R functions include:
 
 * [[reduceQuants]] - reduce a set of regions into a single measure per subject. Useful for doing something like: finding the volume and mean cortical thickness in left frontal cortex.
 
-Rather than install QuANTs on your own machine it may be easiest to use to R installed at: 
+Rather than installing QuANTs on your own machine it may be easiest to use to R installed at: 
 
 /data/grossman/pipedream2018/bin/R/R-3.4.3/bin/R
 
