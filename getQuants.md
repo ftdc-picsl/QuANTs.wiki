@@ -37,7 +37,7 @@ The measure of interest (the thing you want to study). This should have a 1-to-1
 * DTI-based metrics are on the way
 
 ### Metric
-The summary statistic used on all voxels in the region. You probably want "mean" but options are:
+The summary statistic used on all voxels in the region. You probably want "mean." This should have a 1-to-1 mapping with measure (see below) but options are:
 
 * numeric: use this when no summary stats is needed (e.g. when measure is "volume")
 * mean
@@ -46,6 +46,15 @@ The summary statistic used on all voxels in the region. You probably want "mean"
 * max
 * q1
 * q3
+
+## Measures & Metric
+As mentioned above, there should always be a 1-to-1 mapping between measure and metric. For example, if you want volume and mean cortical thickness values for you regions, you would use:<br>
+measure=c("volume", "thickness")<br>
+metric=c("numeric", "mean")
+
+
+
+
 
 ## Here are some examples:
 For all examples:
