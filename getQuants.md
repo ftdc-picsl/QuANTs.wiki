@@ -69,7 +69,7 @@ In this format, each row describes a single data-point. While this format is les
 In the long-format, the naming of columns is always the same (see "Long vs. wide format"). In wide-format, columns need to be named uniquely to distinguish data. The default naming convention is "system_label_metric_measure", so you could get a column named "mindboggle_35_numeric_volume". This system prevents any possible ambiguity in naming, but lacks context. When retrieving values for a single labeling system, the "rename" flag will attempt to give a more human readable column name such as "brain_stem_numeric_volume"
 
 ## Merging labels
-If you want to create supersets of existing anatomic label, see the [[reduceQuants]] function.
+If you want to create supersets of existing anatomic labels, see the [[reduceQuants]] function.
 
 ## Here are some examples:
 For all examples:
