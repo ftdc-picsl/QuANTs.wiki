@@ -8,10 +8,14 @@ Quality control, quantifying regional values, and querying of ANTs output. There
 Here we will focus on 1, the R functions that may be used to access the data in a hopefully convenient way.
 For questions (at Penn) please post on the #quants channel at https://ftdc-picsl.slack.com
 
-Rather than installing QuANTs on your own machine it may be easiest to use to R installed at: 
+Rather than installing QuANTs on your own machine it may be easiest to use the R installed on the cluster:
+
 export R_LIBS=""
+
 export R_LIBS_USER=""
+
 /data/grossman/pipedream2018/bin/R/R-3.4.3/bin/R
+
 > library(QuANTs)
 
 * [[reduceQuants]] - reduce a set of regions into a single measure per subject. Useful for doing something like: finding the volume and mean cortical thickness in left frontal cortex.
