@@ -10,7 +10,7 @@ If you only include the required parameters you will get all data for all subjec
 
 * date: a list of **_dates_** for each id in the id-list (default is to obtain all dates for each id)
 * system: the name of the labeling system used to define the **_anatomy_** (may be a list)
-* label: the label numbers used by the to identify **_anatomy_** (only use this when asking for a single system)
+* label: the label numbers used by the system to identify **_anatomy_** (only use this when asking for a single system)
 * measure: the image **_measure_** of interest (e.g. "thickness", "volume", etc)
 * metric: the **_summary_** metric (e.g. "mean", "max", etc)
 * as.wide: boolean flag to return a wide-format data.frame (default is FALSE)
