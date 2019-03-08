@@ -8,12 +8,9 @@ Quality control, quantifying regional values, and querying of ANTs output. There
 Here we will focus on 1, the R functions that may be used to access the data in a hopefully convenient way.
 For questions (at Penn) please post on the #quants channel at https://ftdc-picsl.slack.com
 
-Rather than installing QuANTs on your own machine it may be easiest to use the R installed on the cluster:
-
-export R_LIBS=""
-
-export R_LIBS_USER=""
-
+Rather than installing QuANTs on your own machine it may be easiest to use the R installed on the cluster:<br>
+export R_LIBS=""<br>
+export R_LIBS_USER=""<br>
 /data/grossman/pipedream2018/bin/R/R-3.4.3/bin/R
 
 > library(QuANTs)
