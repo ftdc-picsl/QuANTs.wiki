@@ -6,7 +6,7 @@ The required parameters are:
 * path: **_location_** of antsct base directory, e.g. /data/grossman/pipedream2018/crossSectional/antsct/
 * id: list of **_subjects_** to get data for
 
-If you only include the required parameters you will get all data for all subjects at all times which is probably a lot more than what you are actually interested in. The following parameters will help you narrow down the data returned and control the format in which the date is returned.
+If you only include the required parameters you will get all data for all subjects at all times which is probably a lot more than what you are actually interested in. The following parameters will help you narrow down the data returned and control the format in which the data is returned.
 
 * date: a list of **_dates_** for each id in the id-list (default is to obtain all dates for each id)
 * system: the name of the labeling system used to define the **_anatomy_** (may be a list)
