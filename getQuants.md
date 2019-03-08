@@ -32,10 +32,19 @@ Each system uses labels (i.e. positive integers) to identify specific anatomical
 ### Measure
 The measure of interest, current options include:
 
-* volume
-* thickness
+* volume: volume in mm^3
+* thickness: cortical thickness (only defined for cortical regions)
 
+### Metric
+The summary statistic used on the measure. You probably want "mean" but options are:
 
+* numeric: use this when no summary stats is needed (e.g. when measure is "volume")
+* mean: mean of all voxels in the region
+* median
+* min
+* max
+* q1
+* q3
 
 ## Here are some examples:
 For all examples:
