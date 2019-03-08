@@ -75,22 +75,22 @@ For all examples:
 path="/data/grossman/pipedream2018/crossSectional/antsct"
 ids = c("100006","100013","100015","100061","100064")
 </pre>
-### To get brain volumes
+To get brain volumes
 <pre>brainVolumes = getQuants(path=path, id=ids, system="brain", measure="volume", as.wide=T)</pre>
 
-### To get the volumes of the six-tissue segmentations:
+To get the volumes of the six-tissue segmentations:
 <pre>tissueVolumes = getQuants(path=path, id=ids, system="antsct", measure="volume", as.wide=T)</pre>
 
-### To get the volumes of only white matter and cortex
+To get the volumes of only white matter and cortex
 <pre>tissue2Volumes = getQuants(path=path, id=ids, system="antsct", measure="volume", label=c(2,3), as.wide=T)</pre>
 
-### To get mindboggle label volumes
+To get mindboggle label volumes
 <pre>mbVolumes = getQuants(path=path, id=ids, system="mindboggle", measure="volume", as.wide=T)</pre>
 
-### To get mean thickness in mindboggle labels
+To get mean thickness in mindboggle labels
 <pre>mbThickness = getQuants(path=path, id=ids, system="mindboggle", measure="thickness", metric="mean", as.wide=T)</pre>
 
-### To get volume of left-hemisphere, temporal-lobe, cortical regions
+To get volume of left-hemisphere, temporal-lobe, cortical regions
 The built in [[label-systems]] have associated meta-data that is available in QuANTs. A helper routine, [[getQuantsLabelNumbers]] is provided to extract subsets of interest.
 
 <pre>
