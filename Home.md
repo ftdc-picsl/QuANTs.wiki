@@ -12,7 +12,7 @@ Rather than installing QuANTs on your own machine it may be easiest to use the R
 export R_LIBS=""<br>
 export R_LIBS_USER=""<br>
 /data/grossman/pipedream2018/bin/R/R-3.4.3/bin/R<br>
-> library(QuANTs)
+\> library(QuANTs)
 
 
 
