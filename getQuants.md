@@ -20,8 +20,8 @@ If you only include the required parameters you will get all data for all subjec
 ## Some hints on making sure getQuants gets the quants you want(s)
 
 ### Dates
-Your dates must be formatted to be the same as the format in which the data are stored, which is YYYYMMDD. If you have another format, R provides some tools for getting what you need. For example, if you have a date that looks like "10-29-16" and is stored in a data.frame as df$Date, you can get the format you need with:<br>
-df$DateFormatted = format( as.Date(df$Date, format="%m-%d-%y"), format="%Y%m%d" )
+Your dates must be formatted to be the same as the format in which the data are stored, which is YYYYMMDD. If you have another format, R provides some tools for getting what you need. For example, if you have a date that looks like "10-29-16" and is stored in a data.frame as df$Date, you can get the format you need with:
+<pre>df$DateFormatted = format( as.Date(df$Date, format="%m-%d-%y"), format="%Y%m%d" )</pre>
 
  
 
