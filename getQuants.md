@@ -47,7 +47,7 @@ The summary statistic used on all voxels in the region. You probably want "mean.
 * q1
 * q3
 
-## Measure & Metric
+### Measure & Metric
 As mentioned above, there should always be a 1-to-1 mapping between measure and metric. For example, if you want volume and mean cortical thickness values for your regions, you would use:
 
 measure=c("volume", "thickness")<br>
