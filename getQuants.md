@@ -54,7 +54,7 @@ measure=c("volume", "thickness")<br>
 metric=c("numeric", "mean")
 
 ### Long vs. wide format
-The data is stored in long format and is returned that way be default with the following columns:
+The data is stored in long format and is returned that way by default with the following columns:
 * id 
 * date
 * system
