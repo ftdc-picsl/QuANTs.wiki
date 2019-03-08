@@ -17,6 +17,8 @@ If you only include the required parameters you will get all data for all subjec
 * rename: boolean flag to return descriptive names instead of 'system_label_metric_measure' (default is FALSE)
 * with.filenames: boolean to return filenames associated with each value (default is FALSE)
 
+### Some hints on making sure getQuants gets the quants you want(s)
+
 ## Here are some examples:
 For all examples:
 <pre>
