@@ -17,7 +17,14 @@ If you only include the required parameters you will get all data for all subjec
 * rename: boolean flag to return descriptive names instead of 'system_label_metric_measure' (default is FALSE)
 * with.filenames: boolean to return filenames associated with each value (default is FALSE)
 
-### Some hints on making sure getQuants gets the quants you want(s)
+## Some hints on making sure getQuants gets the quants you want(s)
+
+### Dates
+Your dates must be formatted to be the same as the format in which the data are stored, which is YYYYMMDD. If you have another format, R provides some tools for getting what you need. For example, if you have a date that looks like "10-29-16" and is stored in a data.frame as df$Date, you can get the format you need with:<br>
+df$DateFormatted = format( as.Date(df$Date, format="%m-%d-%y"), format="%Y%m%d" )
+
+ 
+
 
 ## Here are some examples:
 For all examples:
