@@ -34,6 +34,7 @@ The measure of interest (the thing you want to study), current options include:
 
 * volume: volume in mm^3
 * thickness: cortical thickness (only defined for cortical regions)
+* DTI-based metrics are on the way
 
 ### Metric
 The summary statistic used on the measure. You probably want "mean" but options are:
