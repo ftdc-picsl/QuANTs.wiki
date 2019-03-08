@@ -14,6 +14,8 @@ export R_LIBS_USER=""<br>
 /data/grossman/pipedream2018/bin/R/R-3.4.3/bin/R<br>
 \> library(QuANTs)
 
+The workhouse of the package is the [[getQuants]] function. Here we'll describe its basic use and later we will discuss some helper functions that can make more complex tasks less complicated. The basic idea behind getQuants() is that allows the user to treat the output of the image processing pipeline as a database that one can query to obtain the data of interest. getQuants() attempts to fullfill the following request: "For the data stored at this location, I would like to obtain this summary of this measure in this anatomy for these subjects whose data was acquired on these dates."
+
 
 
 * [[reduceQuants]] - reduce a set of regions into a single measure per subject. Useful for doing something like: finding the volume and mean cortical thickness in left frontal cortex.
