@@ -23,7 +23,8 @@ If you only include the required parameters you will get all data for all subjec
 Your dates must be formatted to be the same as the format in which the data are stored, which is YYYYMMDD. If you have another format, R provides some tools for getting what you need. For example, if you have a date that looks like "10-29-16" and is stored in a data.frame as df$Date, you can get the format you need with:
 <pre>df$DateFormatted = format( as.Date(df$Date, format="%m-%d-%y"), format="%Y%m%d" )</pre>
 
- 
+### System
+This specifies the anatomical labeling scheme that you want. In most cases, you'll want to use "mindboggle" for the system. For more information on this, and other available schemes, please see the [[label-systems]] page. 
 
 
 ## Here are some examples:
