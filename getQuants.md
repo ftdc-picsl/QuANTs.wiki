@@ -6,15 +6,15 @@ The required parameters are:
 * path: **_location_** of antsct base directory, e.g. /data/grossman/pipedream2018/crossSectional/antsct/
 * id: list of **_subjects_** to get data for
 
-A number of optional parameters, make it easier to obtain only the values of interest, these may be a single string, or a vector of strings:
+If you only include the required parameters you will get all data for all subjects at all times which is probably a lot more than what you are actually interested in. The following parameters will help you narrow down the data returned and control the format in which the date is returned.
 
-* date: a list with a date for each id in the list (default is to obtain all dates for each id)
-* system: only return values for the labeling system/s indicated
-* label: the label numbers to return
-* measure: the measure of interest (e.g. "thickness", "volume", etc)
-* metric: the summary metric (e.g. "mean", "max", etc)
-* as.wide: boolean flag to return a wide-format data.frame
-* rename: boolean flag to return descriptive names
+* date: a list of **_dates_** for each id in the id-list (default is to obtain all dates for each id)
+* system: the name of the labeling system used to define the **_anatomy_** (may be a list)
+* label: the label numbers used by the to identify **_anatomy_** (only use this when asking for a single system)
+* measure: the image **_measure_** of interest (e.g. "thickness", "volume", etc)
+* metric: the **_summary_** metric (e.g. "mean", "max", etc)
+* as.wide: boolean flag to return a wide-format data.frame (default is long-format)
+* rename: boolean flag to return descriptive names (default is 'system_label_metric_measure')
 
 ## Here are some examples:
 For all examples:
