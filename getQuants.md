@@ -27,7 +27,7 @@ Your dates must be formatted to be the same as the format in which the data are 
 This specifies the anatomical labeling scheme that you want. In most cases, you'll want to use "mindboggle" for the system. For more information on this, and other available schemes, please see the [[label-systems]] page. 
 
 ### Label
-Each system uses labels (i.e. positive integers) to identify specific anatomical regions. By passing a list of  labels you can obtain data for the specific regions of interest. Since each system has it's own definitions, please see the [[label-system]] page for more information. You may also want to consider the helper function [[getQuantsLabelNumbers]] which helps select labels of interest.
+Each system uses labels (i.e. positive integers) to identify specific anatomical regions. By passing a list of  labels you can obtain data for the specific regions of interest. Since each system has it's own definitions, please see the [[label-systems]] page for more information. You may also want to consider the helper function [[getQuantsLabelNumbers]] which helps select labels of interest.
 
 ### Measure
 The measure of interest, current options include:
