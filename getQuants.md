@@ -37,10 +37,10 @@ The measure of interest (the thing you want to study), current options include:
 * DTI-based metrics are on the way
 
 ### Metric
-The summary statistic used on the measure. You probably want "mean" but options are:
+The summary statistic used on all voxels in the region. You probably want "mean" but options are:
 
 * numeric: use this when no summary stats is needed (e.g. when measure is "volume")
-* mean: mean of all voxels in the region
+* mean
 * median
 * min
 * max
