@@ -11,9 +11,10 @@ For questions (at Penn) please post on the #quants channel at https://ftdc-picsl
 Rather than installing QuANTs on your own machine it may be easiest to use the R installed on the cluster:<br>
 export R_LIBS=""<br>
 export R_LIBS_USER=""<br>
-/data/grossman/pipedream2018/bin/R/R-3.4.3/bin/R
-
+/data/grossman/pipedream2018/bin/R/R-3.4.3/bin/R<br>
 > library(QuANTs)
+
+
 
 * [[reduceQuants]] - reduce a set of regions into a single measure per subject. Useful for doing something like: finding the volume and mean cortical thickness in left frontal cortex.
 
