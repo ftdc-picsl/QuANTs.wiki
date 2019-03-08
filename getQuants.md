@@ -91,7 +91,7 @@ ids = c("100006","100013","100015","100061","100064")
 <pre>mbThickness = getQuants(path=path, id=ids, system="mindboggle", measure="thickness", metric="mean", as.wide=T)</pre>
 
 ### To get volume of left-hemisphere, temporal-lobe, cortical regions
-The built in labelsets have associated meta-data that is available in QuANTs. A helper routine is provided to extract subsets of interest.
+The built in [[label-systems]] have associated meta-data that is available in QuANTs. A helper routine, [[getQuantsLabelNumbers]] is provided to extract subsets of interest.
 
 <pre>
 labels = getQuantsLabelNumbers( system="mindboggle", hemisphere="left", cortex=TRUE, group="temporal" )
