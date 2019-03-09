@@ -14,7 +14,7 @@ export R_LIBS_USER=""<br>
 /data/grossman/pipedream2018/bin/R/R-3.4.3/bin/R<br>
 \> library(QuANTs)
 
-The workhouse of the package is the [[getQuants]] function. Follow the link to learn more about its basic use and links to helper functions that can make more complex tasks less complicated. The basic idea behind [[getQuants]] is that allows the user to treat the output of the image processing pipeline as a database that one can query to obtain the data of interest. In other words, [[getQuants]] attempts to fulfill the following request: "For the data stored at this **_location_**, I would like to obtain this **_summary_** of this **_measure_** in this **_anatomy_** for these **_subjects_** whose data was acquired on these **_dates_**."
+The workhouse of the package is the [[getQuants]] function. Follow the link to learn more about its basic use and links to helper functions that can make more complex tasks less complicated. The basic idea behind [[getQuants]] is that it allows the user to treat the output of the image processing pipeline as a database that one can query to obtain the data of interest. In other words, [[getQuants]] attempts to fulfill the following request: "For the data stored at this **_location_**, I would like to obtain this **_summary_** of this **_measure_** in this **_anatomy_** for these **_subjects_** whose data was acquired on these **_dates_**."
 
 
 
