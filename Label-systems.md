@@ -2,8 +2,32 @@ A number of different labeling systems are available for obtaining summary measu
 
 * brain: this 'system' contains one measure, the volume of the generated brain mask image
 * antsct: the classes from the 6-class segmentation step in the ANTs pipeline 
-* mindboggle: tlabels obtained from the joint label fusion (JLF) pipeline, they include both cortical and non-cortical structures
-* jhu: white matter labels defined in template space
+* mindboggle: labels obtained from the joint label fusion (JLF) pipeline, they include both cortical and non-cortical structures. The meta-info is found in the "mindBoggleLabels" and "mindBoggleLabelsExtended" data.frames that are included in QuANTs. The 'extended' contains info for labels that do not appear in our pipeline.
+* jhuLabels: white matter labels defined in template space
+* jhuTracts: white matter labels defined in template space
 * mideval: deep gray labels defined in a template space
 
-MORE TO COME
+## brain 
+Not much to this one, just the volume of the brainmask
+
+## antsct
+Includes 6 labels
+1. CSF
+2. Cortex
+3. White matter
+4. Deep Gray
+5. Brainstem
+6. Cerebellum
+
+A few notes
+* The labels for deep gray and brainstem are really just different versions of "not-cortex" and should not be used to any analyses
+* The values for cortex have been refined using the cortical thickness maps that the pipeline produces. Any voxel with zero thickness is excluded to obtain a more accurate cortical segmentation. 
+* Volumes are reported for all regions and thickness is reported for the cortex label
+
+
+
+
+
+
+
+
