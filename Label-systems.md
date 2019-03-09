@@ -1,11 +1,14 @@
 A number of different labeling systems are available for obtaining summary measures. 
 
+* mindboggle: labels obtained from the joint label fusion (JLF) pipeline, they include both cortical and non-cortical structures. The meta-info is found in the "mindBoggleLabels" and "mindBoggleLabelsExtended" data.frames that are included in QuANTs. The 'extended' contains info for labels that do not appear in our pipeline.
 * brain: this 'system' contains one measure, the volume of the generated brain mask image
 * antsct: the classes from the 6-class segmentation step in the ANTs pipeline 
-* mindboggle: labels obtained from the joint label fusion (JLF) pipeline, they include both cortical and non-cortical structures. The meta-info is found in the "mindBoggleLabels" and "mindBoggleLabelsExtended" data.frames that are included in QuANTs. The 'extended' contains info for labels that do not appear in our pipeline.
 * jhuLabels: white matter labels defined in template space
 * jhuTracts: white matter labels defined in template space
 * mideval: deep gray labels defined in a template space
+
+## mindboggle
+This is the "main" labeling system that we use. It includes 134 unique labels, 98 of which are cortical regions (homologous regions in right and left hemispheres have separate labels). The cortical labels are masked to only include voxels with a non-zero cortical thickness. 
 
 ## brain 
 Not much to this one, just the volume of the brainmask
@@ -24,8 +27,6 @@ A few notes
 * The values for cortex have been refined using the cortical thickness maps that the pipeline produces. Any voxel with zero thickness is excluded to obtain a more accurate cortical segmentation. 
 * Volumes are reported for all regions and thickness is reported for the cortex label
 
-## mindboggle
-This is the "main" labeling system that we use. It includes 134 unique labels, 98 of which are cortical regions (homologous regions in right and left hemispheres have separate labels). The cortical labels are masked to only include voxels with a non-zero cortical thickness. 
 
 
 
