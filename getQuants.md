@@ -63,7 +63,7 @@ The data is stored in long format and is returned that way by default with the f
 * metric 
 * value
 
-In this format, each row describes a single data-point. While this format is less "spreadsheet-like" than what many are used to, it is used by many R packages, most notably ggplot2. However, wide-format is also useful, especially for standard R things like using lm() so the as.wide flag is provided to return a wide-format data.frame
+In this format, each row describes a single data-point, feel free to call it a "quant" :) . While this format is less "spreadsheet-like" than what many are used to, it is used by many R packages, most notably ggplot2. However, wide-format is also useful, especially for standard R things like using lm() so the as.wide flag is provided to return a wide-format data.frame
 
 ### Naming
 In the long-format, the naming of columns is always the same (see "Long vs. wide format"). In wide-format, columns need to be named uniquely to distinguish data. The default naming convention is "system_label_metric_measure", so you could get a column named "mindboggle_35_numeric_volume". This system prevents any possible ambiguity in naming, but lacks context. When retrieving values for a single labeling system, the "rename" flag will attempt to give a more human readable column name such as "brain_stem_numeric_volume"
