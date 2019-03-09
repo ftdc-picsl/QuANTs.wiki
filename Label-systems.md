@@ -25,7 +25,7 @@ A few notes
 * Volumes are reported for all regions and thickness is reported for the cortex label
 
 ## mindboggle
-This is the "main" labeling system that we use.
+This is the "main" labeling system that we use. It includes 134 unique labels, 98 of which are cortical regions (homologous regions in right and left hemispheres have separate labels). The cortical labels are masked to only include voxels with a non-zero cortical thickness. 
 
 
 
