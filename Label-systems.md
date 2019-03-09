@@ -24,8 +24,8 @@ A few notes
 * The values for cortex have been refined using the cortical thickness maps that the pipeline produces. Any voxel with zero thickness is excluded to obtain a more accurate cortical segmentation. 
 * Volumes are reported for all regions and thickness is reported for the cortex label
 
-
-
+## mindboggle
+This is the "main" labeling system that we use.
 
 
 
