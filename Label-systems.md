@@ -73,7 +73,22 @@ Need clarification on where these labels came from. I believe this is a hybrid o
 
 "JHU labels as distributed with FSL."
 
+Smith, Stephen M., et al. "Advances in functional and structural MR image analysis and implementation as FSL." Neuroimage 23 (2004): S208-S219.
+
+@article{smith2004advances,
+  title={Advances in functional and structural MR image analysis and implementation as FSL},
+  author={Smith, Stephen M and Jenkinson, Mark and Woolrich, Mark W and Beckmann, Christian F and Behrens, Timothy EJ and Johansen-Berg, Heidi and Bannister, Peter R and De Luca, Marilena and Drobnjak, Ivana and Flitney, David E and others},
+  journal={Neuroimage},
+  volume={23},
+  pages={S208--S219},
+  year={2004},
+  publisher={Elsevier}
+}
+
+
 ## jhuTracts
+
+"JHU tracts as distributed with FSL."
 
 Smith, Stephen M., et al. "Advances in functional and structural MR image analysis and implementation as FSL." Neuroimage 23 (2004): S208-S219.
 
