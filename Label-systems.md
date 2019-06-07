@@ -90,13 +90,96 @@ Glasser, Matthew F., et al. "A multi-modal parcellation of human cerebral cortex
 
 ## schaefer100
 
+Schaefer, Alexander, et al. "Local-global parcellation of the human cerebral cortex from intrinsic functional connectivity MRI." Cerebral Cortex 28.9 (2017): 3095-3114.
+
+Thomas Yeo, B. T., et al. "The organization of the human cerebral cortex estimated by intrinsic functional connectivity." Journal of neurophysiology 106.3 (2011): 1125-1165.
+
+@article{Schaefer_2017,
+	doi = {10.1093/cercor/bhx179},
+	url = {https://doi.org/10.1093%2Fcercor%2Fbhx179},
+	year = 2017,
+	month = {jul},
+	publisher = {Oxford University Press ({OUP})},
+	pages = {1--20},
+	author = {Alexander Schaefer and Ru Kong and Evan M. Gordon and Timothy O. Laumann and Xi-Nian Zuo and Avram J. Holmes and Simon B. Eickhoff and B.T. Thomas Yeo},
+	title = {Local-Global Parcellation of the Human Cerebral Cortex from Intrinsic Functional Connectivity {MRI}},
+	journal = {Cerebral Cortex}
+}
+@article{Thomas_Yeo_2011,
+	doi = {10.1152/jn.00338.2011},
+	url = {https://doi.org/10.1152%2Fjn.00338.2011},
+	year = 2011,
+	month = {jun},
+	publisher = {American Physiological Society},
+	volume = {106},
+	number = {3},
+	pages = {1125--1165},
+	author = {B. T. Thomas Yeo and F. M. Krienen and J. Sepulcre and M. R. Sabuncu and D. Lashkari and M. Hollinshead and J. L. Roffman and J. W. Smoller and L. Zollei and J. R. Polimeni and B. Fischl and H. Liu and R. L. Buckner},
+	title = {The organization of the human cerebral cortex estimated by intrinsic functional connectivity},
+	journal = {Journal of Neurophysiology}
+}
 
 ## schaefer200
 
+Schaefer, Alexander, et al. "Local-global parcellation of the human cerebral cortex from intrinsic functional connectivity MRI." Cerebral Cortex 28.9 (2017): 3095-3114.
+
+Thomas Yeo, B. T., et al. "The organization of the human cerebral cortex estimated by intrinsic functional connectivity." Journal of neurophysiology 106.3 (2011): 1125-1165.
+
+@article{Schaefer_2017,
+	doi = {10.1093/cercor/bhx179},
+	url = {https://doi.org/10.1093%2Fcercor%2Fbhx179},
+	year = 2017,
+	month = {jul},
+	publisher = {Oxford University Press ({OUP})},
+	pages = {1--20},
+	author = {Alexander Schaefer and Ru Kong and Evan M. Gordon and Timothy O. Laumann and Xi-Nian Zuo and Avram J. Holmes and Simon B. Eickhoff and B.T. Thomas Yeo},
+	title = {Local-Global Parcellation of the Human Cerebral Cortex from Intrinsic Functional Connectivity {MRI}},
+	journal = {Cerebral Cortex}
+}
+@article{Thomas_Yeo_2011,
+	doi = {10.1152/jn.00338.2011},
+	url = {https://doi.org/10.1152%2Fjn.00338.2011},
+	year = 2011,
+	month = {jun},
+	publisher = {American Physiological Society},
+	volume = {106},
+	number = {3},
+	pages = {1125--1165},
+	author = {B. T. Thomas Yeo and F. M. Krienen and J. Sepulcre and M. R. Sabuncu and D. Lashkari and M. Hollinshead and J. L. Roffman and J. W. Smoller and L. Zollei and J. R. Polimeni and B. Fischl and H. Liu and R. L. Buckner},
+	title = {The organization of the human cerebral cortex estimated by intrinsic functional connectivity},
+	journal = {Journal of Neurophysiology}
+}
 
 ## schaefer400
 
+Schaefer, Alexander, et al. "Local-global parcellation of the human cerebral cortex from intrinsic functional connectivity MRI." Cerebral Cortex 28.9 (2017): 3095-3114.
 
+Thomas Yeo, B. T., et al. "The organization of the human cerebral cortex estimated by intrinsic functional connectivity." Journal of neurophysiology 106.3 (2011): 1125-1165.
+
+@article{Schaefer_2017,
+	doi = {10.1093/cercor/bhx179},
+	url = {https://doi.org/10.1093%2Fcercor%2Fbhx179},
+	year = 2017,
+	month = {jul},
+	publisher = {Oxford University Press ({OUP})},
+	pages = {1--20},
+	author = {Alexander Schaefer and Ru Kong and Evan M. Gordon and Timothy O. Laumann and Xi-Nian Zuo and Avram J. Holmes and Simon B. Eickhoff and B.T. Thomas Yeo},
+	title = {Local-Global Parcellation of the Human Cerebral Cortex from Intrinsic Functional Connectivity {MRI}},
+	journal = {Cerebral Cortex}
+}
+@article{Thomas_Yeo_2011,
+	doi = {10.1152/jn.00338.2011},
+	url = {https://doi.org/10.1152%2Fjn.00338.2011},
+	year = 2011,
+	month = {jun},
+	publisher = {American Physiological Society},
+	volume = {106},
+	number = {3},
+	pages = {1125--1165},
+	author = {B. T. Thomas Yeo and F. M. Krienen and J. Sepulcre and M. R. Sabuncu and D. Lashkari and M. Hollinshead and J. L. Roffman and J. W. Smoller and L. Zollei and J. R. Polimeni and B. Fischl and H. Liu and R. L. Buckner},
+	title = {The organization of the human cerebral cortex estimated by intrinsic functional connectivity},
+	journal = {Journal of Neurophysiology}
+}
 
 
 
