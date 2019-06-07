@@ -62,7 +62,7 @@ Tustison, Nicholas J., et al. "Large-scale evaluation of ANTs and FreeSurfer cor
 }
 
 ## midevel
-
+Need clarification on where these labels came from. I believe this is a hybrid of multiple protocols, but I don't know the official origin
 
 ## jhuLabels
 
