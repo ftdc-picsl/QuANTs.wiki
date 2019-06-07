@@ -71,6 +71,7 @@ Need clarification on where these labels came from. I believe this is a hybrid o
 
 ## jhuLabels
 
+"JHU labels as distributed with FSL."
 
 ## jhuTracts
 
