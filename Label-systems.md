@@ -7,8 +7,17 @@ A number of different labeling systems are available for obtaining summary measu
 * jhuTracts: white matter labels defined in template space
 * mideval: deep gray labels defined in a template space
 
-## mindboggle
+## ~~mindboggle~~ brainCOLOR
 This is the "main" labeling system that we use. It includes 134 unique labels, 98 of which are cortical regions (homologous regions in right and left hemispheres have separate labels). The cortical labels are masked to only include voxels with a non-zero cortical thickness. 
+
+Klein, Arno, et al. "Open labels: online feedback for a public resource of manually labeled brain images." 16th Annual Meeting for the Organization of Human Brain Mapping. 2010.
+
+@inproceedings{klein2010open,
+  title={Open labels: online feedback for a public resource of manually labeled brain images},
+  author={Klein, Arno and Dal Canton, Tito and Ghosh, Satrajit S and Landman, Bennett and Lee, Joel and Worth, Andrew},
+  booktitle={16th Annual Meeting for the Organization of Human Brain Mapping},
+  year={2010}
+}
 
 ## brain 
 Not much to this one, just the volume of the brainmask
