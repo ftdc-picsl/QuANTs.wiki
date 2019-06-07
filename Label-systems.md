@@ -10,6 +10,7 @@ A number of different labeling systems are available for obtaining summary measu
 * schaefer100:
 * schaefer200:
 * schaefer400:
+* mristudio: multi-atlas white matter segmentation
 
 ## ~~mindboggle~~ brainCOLOR
 This is the "main" labeling system that we use. It includes 134 unique labels, 98 of which are cortical regions (homologous regions in right and left hemispheres have separate labels). The cortical labels are masked to only include voxels with a non-zero cortical thickness. 
@@ -185,6 +186,8 @@ Thomas Yeo, B. T., et al. "The organization of the human cerebral cortex estimat
 	journal = {Journal of Neurophysiology}
 }
 
+## mristudio
 
+"Data were obtained as a courtesy of Dr. Mori (www.mristudio.org) in Johns Hopkins University"
 
 
