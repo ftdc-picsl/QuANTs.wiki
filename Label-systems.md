@@ -4,7 +4,7 @@ A number of different labeling systems are available for obtaining summary measu
 * brain: this 'system' contains one measure, the volume of the generated brain mask image
 * antsct: the classes from the 6-class segmentation step in the ANTs pipeline 
 * jhuLabels: white matter labels defined in template space
-* jhuTracts: white matter labels defined in template space
+* jhuTracts: white matter labels defined in template space - still evaluating to see if worth including
 * midevel: deep gray labels defined in a template space
 * glasser360: 
 * schaefer100:
