@@ -110,6 +110,7 @@ Thomas Yeo, B. T., et al. "The organization of the human cerebral cortex estimat
 	title = {Local-Global Parcellation of the Human Cerebral Cortex from Intrinsic Functional Connectivity {MRI}},
 	journal = {Cerebral Cortex}
 }
+
 @article{Thomas_Yeo_2011,
 	doi = {10.1152/jn.00338.2011},
 	url = {https://doi.org/10.1152%2Fjn.00338.2011},
@@ -141,6 +142,7 @@ Thomas Yeo, B. T., et al. "The organization of the human cerebral cortex estimat
 	title = {Local-Global Parcellation of the Human Cerebral Cortex from Intrinsic Functional Connectivity {MRI}},
 	journal = {Cerebral Cortex}
 }
+
 @article{Thomas_Yeo_2011,
 	doi = {10.1152/jn.00338.2011},
 	url = {https://doi.org/10.1152%2Fjn.00338.2011},
@@ -172,6 +174,7 @@ Thomas Yeo, B. T., et al. "The organization of the human cerebral cortex estimat
 	title = {Local-Global Parcellation of the Human Cerebral Cortex from Intrinsic Functional Connectivity {MRI}},
 	journal = {Cerebral Cortex}
 }
+
 @article{Thomas_Yeo_2011,
 	doi = {10.1152/jn.00338.2011},
 	url = {https://doi.org/10.1152%2Fjn.00338.2011},
