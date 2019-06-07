@@ -205,6 +205,8 @@ Thomas Yeo, B. T., et al. "The organization of the human cerebral cortex estimat
 
 ## mristudio
 
+Unable to determine the protocol used to generate these labels, so not recommended for now.
+
 "Data were obtained as a courtesy of Dr. Mori (www.mristudio.org) in Johns Hopkins University"
 
 
