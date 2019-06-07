@@ -6,6 +6,10 @@ A number of different labeling systems are available for obtaining summary measu
 * jhuLabels: white matter labels defined in template space
 * jhuTracts: white matter labels defined in template space
 * midevel: deep gray labels defined in a template space
+* glasser360: 
+* schaefer100:
+* schaefer200:
+* schaefer400:
 
 ## ~~mindboggle~~ brainCOLOR
 This is the "main" labeling system that we use. It includes 134 unique labels, 98 of which are cortical regions (homologous regions in right and left hemispheres have separate labels). The cortical labels are masked to only include voxels with a non-zero cortical thickness. 
