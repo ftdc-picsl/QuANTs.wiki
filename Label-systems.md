@@ -72,6 +72,21 @@ Need clarification on where these labels came from. I believe this is a hybrid o
 
 ## glasser360
 
+Glasser, Matthew F., et al. "A multi-modal parcellation of human cerebral cortex." Nature 536.7615 (2016): 171.
+
+@article{Glasser_2016,
+	doi = {10.1038/nature18933},
+	url = {https://doi.org/10.1038%2Fnature18933},
+	year = 2016,
+	month = {jul},
+	publisher = {Springer Nature},
+	volume = {536},
+	number = {7615},
+	pages = {171--178},
+	author = {Matthew F. Glasser and Timothy S. Coalson and Emma C. Robinson and Carl D. Hacker and John Harwell and Essa Yacoub and Kamil Ugurbil and Jesper Andersson and Christian F. Beckmann and Mark Jenkinson and Stephen M. Smith and David C. Van Essen},
+	title = {A multi-modal parcellation of human cerebral cortex},
+	journal = {Nature}
+}
 
 ## schaefer100
 
