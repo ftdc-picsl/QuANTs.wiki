@@ -1,6 +1,6 @@
 A number of different labeling systems are available for obtaining summary measures. 
 
-* ~~mindboggle~~ brainCOLOR: labels obtained from the joint label fusion (JLF) pipeline, they include both cortical and non-cortical structures. The meta-info is found in the "braincolorLabels" and "braincolorLabelsExtended" data.frames that are included in QuANTs. The 'Extended' contains info for labels that do not appear in our pipeline.
+* ~~mindboggle~~ braincolorLabels: labels obtained from the joint label fusion (JLF) pipeline, they include both cortical and non-cortical structures. The meta-info is found in the "braincolorLabels" and "braincolorLabelsExtended" data.frames that are included in QuANTs. The 'Extended' contains info for labels that do not appear in our pipeline, but are technically part of the pipeline.
 * brain: this 'system' contains one measure, the volume of the generated brain mask image
 * antsct: the classes from the 6-class segmentation step in the ANTs pipeline 
 * jhuLabels: white matter labels defined in template space
