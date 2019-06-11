@@ -1,16 +1,16 @@
 A number of different labeling systems are available for obtaining summary measures. 
 
 * Processing derived
-- antsct
-- brain
+  - antsct
+  - brain
 * Joint label fusion 
-- brainCOLOR
+  - brainCOLOR
 * Systems defined in MNI152 space
-- jhuLabels
-- jhuTracts
-- glasser360
-- midevel
-- schaefer100/200/400
+  - jhuLabels
+  - jhuTracts
+  - glasser360
+  - midevel
+  - schaefer100/200/400
 
 
 * ~~mindboggle~~ braincolorLabels: labels obtained from the joint label fusion (JLF) pipeline, they include both cortical and non-cortical structures. The meta-info is found in the "braincolorLabels" and "braincolorLabelsExtended" data.frames that are included in QuANTs. The 'Extended' contains info for labels that do not appear in our pipeline, but are technically part of the pipeline.
