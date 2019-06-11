@@ -12,21 +12,9 @@ A number of different labeling systems are available for obtaining summary measu
 * schaefer400:
 * mristudio: multi-atlas white matter segmentation
 
-## ~~mindboggle~~ brainCOLOR
-This is the "main" labeling system that we use. It includes 134 unique labels, 98 of which are cortical regions (homologous regions in right and left hemispheres have separate labels). The cortical labels are masked to only include voxels with a non-zero cortical thickness. 
+## Systems derived from processing pipeline
 
-![brainCOLOR image](https://github.com/ftdc-picsl/QuANTs/blob/master/docs/braincolor.png)
-
-Klein, Arno, et al. "Open labels: online feedback for a public resource of manually labeled brain images." 16th Annual Meeting for the Organization of Human Brain Mapping. 2010.
-
-@inproceedings{klein2010open,
-  title={Open labels: online feedback for a public resource of manually labeled brain images},
-  author={Klein, Arno and Dal Canton, Tito and Ghosh, Satrajit S and Landman, Bennett and Lee, Joel and Worth, Andrew},
-  booktitle={16th Annual Meeting for the Organization of Human Brain Mapping},
-  year={2010}
-}
-
-## brain 
+### brain 
 Not much to this one, just the volume of the brainmask
 
 Tustison, Nicholas J., et al. "Large-scale evaluation of ANTs and FreeSurfer cortical thickness measurements." Neuroimage 99 (2014): 166-179.
@@ -42,7 +30,7 @@ Tustison, Nicholas J., et al. "Large-scale evaluation of ANTs and FreeSurfer cor
 }
 
 
-## antsct
+### antsct
 Includes 6 labels
 1. CSF
 2. Cortex
@@ -68,12 +56,30 @@ Tustison, Nicholas J., et al. "Large-scale evaluation of ANTs and FreeSurfer cor
   publisher={Elsevier}
 }
 
-## midevel
+## Joint label fusion label sets
+
+### ~~mindboggle~~ brainCOLOR
+This is the "main" labeling system that we use. It includes 134 unique labels, 98 of which are cortical regions (homologous regions in right and left hemispheres have separate labels). The cortical labels are masked to only include voxels with a non-zero cortical thickness. 
+
+![brainCOLOR image](https://github.com/ftdc-picsl/QuANTs/blob/master/docs/braincolor.png)
+
+Klein, Arno, et al. "Open labels: online feedback for a public resource of manually labeled brain images." 16th Annual Meeting for the Organization of Human Brain Mapping. 2010.
+
+@inproceedings{klein2010open,
+  title={Open labels: online feedback for a public resource of manually labeled brain images},
+  author={Klein, Arno and Dal Canton, Tito and Ghosh, Satrajit S and Landman, Bennett and Lee, Joel and Worth, Andrew},
+  booktitle={16th Annual Meeting for the Organization of Human Brain Mapping},
+  year={2010}
+}
+
+## Label systems defined in MNI152 space
+
+### midevel
 These subcortical structures are defined in MNI152 space. Need clarification on where these labels came from. I believe this is a hybrid of multiple protocols, but I don't know the origin. 
 
 ![midevel image](https://github.com/ftdc-picsl/QuANTs/blob/master/docs/midevel.png)
 
-## jhuLabels
+### jhuLabels
 
 "JHU labels as distributed with FSL." These white matter labels are defined in MNI152 space.
 
@@ -92,7 +98,7 @@ Smith, Stephen M., et al. "Advances in functional and structural MR image analys
 }
 
 
-## jhuTracts
+### jhuTracts
 
 "JHU tracts as distributed with FSL."
 
@@ -110,7 +116,7 @@ Smith, Stephen M., et al. "Advances in functional and structural MR image analys
 
 
 
-## glasser360
+### glasser360
 
 ![glasser360 image](https://github.com/ftdc-picsl/QuANTs/blob/master/docs/glasser360.png)
 
@@ -130,7 +136,7 @@ Glasser, Matthew F., et al. "A multi-modal parcellation of human cerebral cortex
 	journal = {Nature}
 }
 
-## schaefer100
+### schaefer100
 
 ![schaefer100 image](https://github.com/ftdc-picsl/QuANTs/blob/master/docs/schaefer100.png)
 
@@ -164,7 +170,7 @@ Thomas Yeo, B. T., et al. "The organization of the human cerebral cortex estimat
 	journal = {Journal of Neurophysiology}
 }
 
-## schaefer200
+### schaefer200
 
 ![schaefer200 image](https://github.com/ftdc-picsl/QuANTs/blob/master/docs/schaefer200.png)
 
@@ -198,7 +204,7 @@ Thomas Yeo, B. T., et al. "The organization of the human cerebral cortex estimat
 	journal = {Journal of Neurophysiology}
 }
 
-## schaefer400
+### schaefer400
 
 ![schaefer400 image](https://github.com/ftdc-picsl/QuANTs/blob/master/docs/schaefer400.png)
 
@@ -232,7 +238,9 @@ Thomas Yeo, B. T., et al. "The organization of the human cerebral cortex estimat
 	journal = {Journal of Neurophysiology}
 }
 
-## mristudio
+## WIPs - candidate label systems being explored
+
+### mristudio
 
 Unable to determine the protocol used to generate these labels, so not recommended for now.
 
