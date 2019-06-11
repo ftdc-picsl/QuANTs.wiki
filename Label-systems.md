@@ -44,6 +44,8 @@ A few notes
 * The values for cortex have been refined using the cortical thickness maps that the pipeline produces. Any voxel with zero thickness is excluded to obtain a more accurate cortical segmentation. 
 * Volumes are reported for all regions and thickness is reported for the cortex label
 
+![six tissue image](https://github.com/ftdc-picsl/QuANTs/blob/master/docs/sixClasses.png)
+
 Tustison, Nicholas J., et al. "Large-scale evaluation of ANTs and FreeSurfer cortical thickness measurements." Neuroimage 99 (2014): 166-179.
 
 @article{tustison2014large,
