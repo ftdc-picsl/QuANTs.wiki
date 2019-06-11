@@ -126,6 +126,8 @@ Glasser, Matthew F., et al. "A multi-modal parcellation of human cerebral cortex
 
 ## schaefer100
 
+![schaefer100 image](https://github.com/ftdc-picsl/QuANTs/blob/master/docs/schaefer100.png)
+
 Schaefer, Alexander, et al. "Local-global parcellation of the human cerebral cortex from intrinsic functional connectivity MRI." Cerebral Cortex 28.9 (2017): 3095-3114.
 
 Thomas Yeo, B. T., et al. "The organization of the human cerebral cortex estimated by intrinsic functional connectivity." Journal of neurophysiology 106.3 (2011): 1125-1165.
@@ -158,6 +160,8 @@ Thomas Yeo, B. T., et al. "The organization of the human cerebral cortex estimat
 
 ## schaefer200
 
+![schaefer200 image](https://github.com/ftdc-picsl/QuANTs/blob/master/docs/schaefer200.png)
+
 Schaefer, Alexander, et al. "Local-global parcellation of the human cerebral cortex from intrinsic functional connectivity MRI." Cerebral Cortex 28.9 (2017): 3095-3114.
 
 Thomas Yeo, B. T., et al. "The organization of the human cerebral cortex estimated by intrinsic functional connectivity." Journal of neurophysiology 106.3 (2011): 1125-1165.
@@ -189,6 +193,8 @@ Thomas Yeo, B. T., et al. "The organization of the human cerebral cortex estimat
 }
 
 ## schaefer400
+
+![schaefer400 image](https://github.com/ftdc-picsl/QuANTs/blob/master/docs/schaefer400.png)
 
 Schaefer, Alexander, et al. "Local-global parcellation of the human cerebral cortex from intrinsic functional connectivity MRI." Cerebral Cortex 28.9 (2017): 3095-3114.
 
