@@ -61,7 +61,7 @@ Tustison, Nicholas J., et al. "Large-scale evaluation of ANTs and FreeSurfer cor
 ## Joint label fusion label sets
 
 ### ~~mindboggle~~ brainCOLOR
-This is the "main" labeling system that we use. It includes 134 unique labels, 98 of which are cortical regions (homologous regions in right and left hemispheres have separate labels). The cortical labels are masked to only include voxels with a non-zero cortical thickness. Previously we were referring to this as the "mindboggle" labels, but this can lead to confusion as the mindboggle project developed multiple labeling systems (see link below) and the cortical only DTK labeling is perhaps more widely recognized. To avoid confusion we will henceforth refer to the whole-brain labels as the brainCOLOR labels.  
+This is the "main" labeling system that we use. It includes 134 unique labels, 98 of which are cortical regions (homologous regions in right and left hemispheres have separate labels). The cortical labels are masked to only include voxels with a non-zero cortical thickness. Previously we were referring to this as the "mindboggle" labels, but this can lead to confusion as the mindboggle project developed multiple labeling systems (see link below) and the cortical only DKT labeling is perhaps more widely recognized. To avoid confusion we will henceforth refer to the whole-brain labels as the brainCOLOR labels.  
 
 [More info](https://mindboggle.info/braincolor/)
 
