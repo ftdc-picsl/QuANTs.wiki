@@ -11,7 +11,7 @@ A number of different labeling systems are available for obtaining summary measu
   - glasser360
   - midevel
   - schaefer100/200/400
-* Ohter
+* Other
   - mristudio: multi-atlas white matter segmentation
 
 ## Systems derived from processing pipeline
