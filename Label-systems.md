@@ -16,22 +16,6 @@ A number of different labeling systems are available for obtaining summary measu
 
 ## Systems derived from processing pipeline
 
-### brain 
-Not much to this one, just the volume of the brainmask
-
-Tustison, Nicholas J., et al. "Large-scale evaluation of ANTs and FreeSurfer cortical thickness measurements." Neuroimage 99 (2014): 166-179.
-
-@article{tustison2014large,
-  title={Large-scale evaluation of ANTs and FreeSurfer cortical thickness measurements},
-  author={Tustison, Nicholas J and Cook, Philip A and Klein, Arno and Song, Gang and Das, Sandhitsu R and Duda, Jeffrey T and Kandel, Benjamin M and van Strien, Niels and Stone, James R and Gee, James C and others},
-  journal={Neuroimage},
-  volume={99},
-  pages={166--179},
-  year={2014},
-  publisher={Elsevier}
-}
-
-
 ### antsct
 Includes 6 labels
 1. CSF
@@ -47,6 +31,21 @@ A few notes
 * Volumes are reported for all regions and thickness is reported for the cortex label
 
 ![six tissue image](https://github.com/ftdc-picsl/QuANTs/blob/master/docs/sixClasses.png)
+
+Tustison, Nicholas J., et al. "Large-scale evaluation of ANTs and FreeSurfer cortical thickness measurements." Neuroimage 99 (2014): 166-179.
+
+@article{tustison2014large,
+  title={Large-scale evaluation of ANTs and FreeSurfer cortical thickness measurements},
+  author={Tustison, Nicholas J and Cook, Philip A and Klein, Arno and Song, Gang and Das, Sandhitsu R and Duda, Jeffrey T and Kandel, Benjamin M and van Strien, Niels and Stone, James R and Gee, James C and others},
+  journal={Neuroimage},
+  volume={99},
+  pages={166--179},
+  year={2014},
+  publisher={Elsevier}
+}
+
+### brain 
+Not much to this one, just the volume of the brainmask produced by antsBrainExtraction.sh. NOTE: I believe we are using a customized version of this script that varies from the official version in the repo so this should be noted.
 
 Tustison, Nicholas J., et al. "Large-scale evaluation of ANTs and FreeSurfer cortical thickness measurements." Neuroimage 99 (2014): 166-179.
 
