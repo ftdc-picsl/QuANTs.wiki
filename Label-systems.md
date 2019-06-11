@@ -106,6 +106,8 @@ Smith, Stephen M., et al. "Advances in functional and structural MR image analys
 
 ## glasser360
 
+![glasser360 image](https://github.com/ftdc-picsl/QuANTs/blob/master/docs/glasser360.png)
+
 Glasser, Matthew F., et al. "A multi-modal parcellation of human cerebral cortex." Nature 536.7615 (2016): 171.
 
 @article{Glasser_2016,
