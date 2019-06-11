@@ -73,7 +73,9 @@ These subcortical structures are defined in MNI152 space. Need clarification on 
 
 ## jhuLabels
 
-"JHU labels as distributed with FSL."
+"JHU labels as distributed with FSL." These white matter labels are defined in MNI152 space.
+
+![jhuLabels image](https://github.com/ftdc-picsl/QuANTs/blob/master/docs/jhuLabels.png)
 
 Smith, Stephen M., et al. "Advances in functional and structural MR image analysis and implementation as FSL." Neuroimage 23 (2004): S208-S219.
 
