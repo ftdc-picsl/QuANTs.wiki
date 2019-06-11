@@ -67,7 +67,9 @@ Tustison, Nicholas J., et al. "Large-scale evaluation of ANTs and FreeSurfer cor
 }
 
 ## midevel
-Need clarification on where these labels came from. I believe this is a hybrid of multiple protocols, but I don't know the official origin
+These subcortical structures are defined in MNI152 space. Need clarification on where these labels came from. I believe this is a hybrid of multiple protocols, but I don't know the origin. 
+
+![midevel image](https://github.com/ftdc-picsl/QuANTs/blob/master/docs/midevel.png)
 
 ## jhuLabels
 
