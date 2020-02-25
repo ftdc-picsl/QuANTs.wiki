@@ -90,6 +90,10 @@ These subcortical structures are defined in MNI152 space. Need clarification on 
 
 ![jhuLabels image](https://github.com/ftdc-picsl/QuANTs/blob/master/docs/jhuLabels.png)
 
+Reference: [Reproducibility of quantitative tractography methods applied to cerebral white matter](https://www.ncbi.nlm.nih.gov/pubmed/17481925)
+
+FSL reference:
+
 Smith, Stephen M., et al. "Advances in functional and structural MR image analysis and implementation as FSL." Neuroimage 23 (2004): S208-S219.
 
 @article{smith2004advances,
@@ -106,6 +110,12 @@ Smith, Stephen M., et al. "Advances in functional and structural MR image analys
 ### jhuTracts
 
 "JHU tracts as distributed with FSL."
+
+Reference:
+
+[Tract probability maps in stereotaxic spaces: analyses of white matter anatomy and tract-specific quantification](https://www.ncbi.nlm.nih.gov/pubmed/17931890)
+
+FSL reference:
 
 Smith, Stephen M., et al. "Advances in functional and structural MR image analysis and implementation as FSL." Neuroimage 23 (2004): S208-S219.
 
